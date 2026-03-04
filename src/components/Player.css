@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap');
+
+.players-list-section {
+  background-color: #02051f;
+  padding: 60px 20px;
+  font-family: 'Barlow', sans-serif;
+}
+
+.players-list-section h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  font-size: 2.8rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  border-left: 5px solid #da291c;
+}
+
+.players-list-section .section-subtitle {
+  color: #a0a8cc;
+  font-size: 0.95rem;
+  margin-bottom: 40px;
+  padding-left: 15px;
+}
+
+.players-list-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── Carte joueur ── */
+.player-card-item {
+  width: 220px;
+  background: linear-gradient(160deg, #0a1060 0%, #04083a 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.player-card-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(218, 41, 28, 0.25) !important;
+}
+
+/* Barre inférieure animée */
+.player-card-item::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #da291c, #1a3bbf);
+  transform: scaleX(0);
+  transition: transform 0.35s ease;
+  transform-origin: left;
+}
+
+.player-card-item:hover::after {
+  transform: scaleX(1);
+}
+
+/* Numéro de maillot en filigrane */
+.player-bg-number {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  color: rgba(255, 255, 255, 0.07);
+  line-height: 1;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Zone image */
+.player-img-box {
+  height: 200px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #1a2080 0%, #04083a 100%);
+}
+
+.player-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s ease;
+}
+
+.player-card-item:hover .player-img-box img {
+  transform: scale(1.06);
+}
+
+/* Corps de la carte */
+.player-card-item .card-body {
+  padding: 16px;
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+}
+
+/* Badge numéro de maillot */
+.player-badge {
+  background: #da291c !important;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  display: inline-block;
+  border: none;
+}
+
+/* Nom du joueur */
+.player-card-item .card-title {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+/* Nationalité */
+.player-nationality {
+  color: #a0a8cc;
+  font-size: 0.82rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.player-card-item hr {
+  border-color: rgba(255, 255, 255, 0.08);
+  margin: 10px 0;
+}
+
+/* Ligne stats (âge / équipe) */
+.player-stats-row {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stat-val {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.stat-lbl {
+  color: #6b75a0;
+  font-size: 0.68rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.stat-equipe {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #ffffff;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  line-height: 1;
+}
